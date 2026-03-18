@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# C/C++ build artifacts
+*.o
+*.obj
+*.so
+*.a
+*.out
+*.exe
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# Editors / IDE
+.vscode/
+.idea/
